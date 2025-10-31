@@ -1,0 +1,6 @@
+{
+  "name": "Go Mini LSP",
+  "version": "0.0.1",
+  "command": "./go-mini-lsp",
+  "languages": ["plaintext", "go"]
+}
